@@ -8,26 +8,24 @@ Device for all cases below: Fairphone (Gen. 6), Android 16 (API 36), build `FP6.
 
 ---
 
-## FC-001: charge limit persists after the setting is switched off
+## FC-001: plugged in, not charging, stuck at 80%
 
-- **Part concerned:** none (software); confounder for BAT and USB.
-- **Status:** open, waiting for a settings toggle and reboot to see if it clears.
+- **Part concerned:** none (charge-limit setting); confounder for BAT and USB.
+- **Status:** explained. The battery-protection setting (80% charge limit) was on.
 
-**Symptom.** The battery-protection (80% charge limit) setting was switched on, later switched off, yet the phone
-still stops charging at 80%.
-
-**Evidence (2026-12-01, via adb):**
+**Observation (2026-12-01, via adb):**
 
 | Source | Value | Meaning |
 |---|---|---|
 | `dumpsys battery` | `AC powered: true`, `level: 80`, `status: 3` | plugged in, 80%, `BATTERY_STATUS_DISCHARGING` |
-| system property | `persist.sys.battery.protect.enable = 1` | the limit is still enabled underneath the UI |
+| system property | `persist.sys.battery.protect.enable = 1` | the charge limit is enabled |
 
 **Why it matters for phone-doctor.** "Plugged in but not charging" also describes a worn USB-C port or a bad
 cable. A detector that treats every interrupted charge as a connector fault would blame the wrong module here.
-Ways to tell them apart:
+The system property is not readable by a normal app, so the app has to tell the cases apart from the charge
+curve itself:
 
-- a policy limit stops at the **same level** every time (here 80%) and the stop is clean;
+- a charge limit stops at the **same level** every time (here 80%) and the stop is clean;
 - a connector fault interrupts at **varying levels**, often with `EXTRA_PLUGGED` flickering and current dropping to zero mid-charge.
 
 **Expected verdict:** charge sessions are flagged as "capped by a charge limit", not counted as connector
@@ -40,11 +38,13 @@ evidence, and capacity estimation uses the partial charges (which coulomb counti
 - **Part concerned:** DSP (display + touch panel), if hardware.
 - **Status:** under investigation.
 
-**Symptom.** After a fall, the on-screen keyboard sometimes types characters the user did not press. Intermittent.
+**Symptom.** After a fall, the on-screen keyboard sometimes types characters the user did not press, while
+the user is typing (not when the phone lies untouched). Intermittent.
 
 **Competing explanations:**
 
-1. Digitizer fault in the display module (ghost touches or a flaky region), caused by the impact.
+1. Digitizer fault in the display module, caused by the impact: a phantom second contact or a mis-placed
+   touch while a finger is on the glass, or a flaky region.
 2. Keyboard app or input-method bug (software).
 3. Something on the glass: screen protector lifting, moisture, charger noise coupling into the panel.
 
@@ -59,8 +59,10 @@ evidence, and capacity estimation uses the partial charges (which coulomb counti
 
 **Reading so far.** In this sample the panel tracks smoothly with no dead zones, jumps or phantom touches, and
 the second test shows the recording does capture real touches, so the silent minute in the first test is a
-genuine negative. Because the fault is intermittent this does not clear the display module. Next: repeat both
-tests when the random typing happens, and note whether it happens on the charger, off it, or both (charger
+genuine negative. Because the fault is intermittent this does not clear the display module. No second contact
+(`ABS_MT_SLOT` events) appeared in the trace. Since the fault shows up while typing, the next test records raw
+events during real typing and looks for extra touch-downs: very short or light taps, or a second contact while
+a finger is down. Also: repeat the tests when the random typing happens, and note whether it happens on the charger, off it, or both (charger
 noise is a known cause of phantom touches).
 
 **Why it matters for phone-doctor.** This is the target case for the M3 touch-grid probe. Note that a normal app
