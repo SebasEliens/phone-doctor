@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probes_title">Probes</string>
+    <string name="probes_placeholder">Guided tests (audio loop, touch grid, display colours, camera, flash) arrive in milestone 3.</string>
+</resources>

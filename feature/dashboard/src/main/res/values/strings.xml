@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dashboard_title">Health overview</string>
+    <string name="dashboard_placeholder">Per-part health appears here once enough data has been logged.</string>
+</resources>

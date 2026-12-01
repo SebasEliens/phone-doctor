@@ -1,0 +1,36 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Python (analysis/)
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Exported device logs can be personal: keep them out of git unless anonymised on purpose.
+analysis/data/raw/
+
+# Personal agent overrides
+*.local.*
+CLAUDE.local.md
+_archive/
