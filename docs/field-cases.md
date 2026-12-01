@@ -54,6 +54,7 @@ the user is typing (not when the phone lies untouched). Intermittent.
 |---|---|---|
 | 2026-12-01 | 60 s untouched, screen on, on charger | 0 touch events (no ghost touches) |
 | 2026-12-01 | Dead-zone trace: 15 finger strokes, mostly over the keyboard area, on charger | no position jumps (largest step 54 units, at a screen edge); reports every 4.2 ms (median); two pauses of 50-67 ms while the finger was down; one 34 ms lift at the left edge, where the finger left the glass |
+| 2026-12-01 | Typed a pangram three times in a notes app (not recorded) | no phantom characters: the fault did not reproduce |
 
 ![Touch trace, 2026-12-01](img/fc-002-touch-trace-2026-12-01.png)
 
