@@ -63,7 +63,7 @@ cd analysis && uv run pytest            # Python side
 
 Stack: Kotlin, Jetpack Compose + Material 3, Navigation 3, Hilt, Room 3, WorkManager, DataStore, Vico, LiteRT.
 See [AGENTS.md](AGENTS.md) for the module map and conventions, [docs/signals.md](docs/signals.md) for every
-signal the app reads, and [docs/adr/](docs/adr/) for design decisions.
+signal the app reads, [docs/field-cases.md](docs/field-cases.md) for real faults used as validation targets, and [docs/adr/](docs/adr/) for design decisions.
 
 ## License
 
