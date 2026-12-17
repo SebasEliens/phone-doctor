@@ -20,7 +20,7 @@ style:
   MagicNumber:
     # Physics code is full of literal constants; prefer named constants in production code
     # but do not flag tests, previews or synthetic-data fixtures.
-    excludes: ['**/test/**', '**/androidTest/**', '**/*Preview*.kt']
+    excludes: ['**/test/**', '**/androidTest/**', '**/*Preview*.kt', '**/sample/**']
     ignorePropertyDeclaration: true
     ignoreCompanionObjectPropertyDeclaration: true
   UnusedPrivateMember:

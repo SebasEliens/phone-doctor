@@ -54,7 +54,7 @@ Requirements: JDK 21, Android SDK (platform 37.2), [uv](https://docs.astral.sh/u
 cd analysis && uv run pytest            # Python side
 ```
 
-Stack: Kotlin, Jetpack Compose + Material 3, Navigation 3, Hilt, Room 3, WorkManager, DataStore, Vico, LiteRT.
+Stack: Kotlin, Jetpack Compose + Material 3, Navigation 3, Hilt, Room 3, WorkManager, DataStore, Vico.
 See [AGENTS.md](AGENTS.md) for the module map and conventions, [docs/signals.md](docs/signals.md) for every
 signal the app reads, [docs/field-cases.md](docs/field-cases.md) for real faults used as validation targets, and [docs/adr/](docs/adr/) for design decisions.
 

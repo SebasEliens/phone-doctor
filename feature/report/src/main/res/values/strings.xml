@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="report_title">Report</string>
-    <string name="report_placeholder">Ranked part verdicts with uncertainty arrive in milestone 5.</string>
+    <string name="report_title">Parts report</string>
+    <string name="report_subtitle">%1$s · %2$s</string>
+    <string name="report_back">Back</string>
+    <string name="report_export">Export</string>
+    <string name="report_intro">Parts ranked by how likely they are to be faulty. Bring this to a repair shop, or use it to order a part.</string>
+    <string name="report_rank">%1$d. %2$s</string>
+    <string name="report_spare_part">Spare part at Fairphone</string>
+    <string name="report_repair_guide">Repair guide</string>
+    <string name="report_not_ranked">Not ranked</string>
+    <string name="report_not_ranked_check_up">%1$s: no check-up run yet</string>
+    <string name="report_not_ranked_charging">%1$s: needs a few charges first</string>
+    <string name="report_not_ranked_no_test">%1$s: no test exists yet</string>
+    <string name="report_empty_title">Nothing to report yet</string>
+    <string name="report_empty_body">Run a check-up, or wait for a few charges. The report ranks parts once there is evidence.</string>
+    <string name="report_links_note">Links open in your browser. Phone Doctor itself has no internet access.</string>
+    <string name="report_touch_never_exported">Touch positions are never exported, because they can show what you typed.</string>
+
+    <string name="export_title">Export</string>
+    <string name="export_intro">Nothing leaves the phone until you pick where to send it.</string>
+    <string name="export_pdf">Parts report</string>
+    <string name="export_pdf_detail">PDF, 1 page · for a repair shop</string>
+    <string name="export_csv">Charge sessions</string>
+    <string name="export_csv_detail">CSV · one row per charge</string>
+    <string name="export_json">Check-up summaries</string>
+    <string name="export_json_detail">JSON · counts and scores, no touch positions</string>
+    <string name="export_includes">Includes the phone model and Android build. No name, account or location.</string>
+    <string name="export_confirm">Choose where to send</string>
+    <string name="export_not_yet">Export arrives with milestone M5</string>
 </resources>

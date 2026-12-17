@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="part_battery">Battery</string>
+    <string name="part_display">Display</string>
+    <string name="part_usb_c_and_loudspeaker">USB-C port and loudspeaker</string>
+    <string name="part_cameras_and_earpiece">Cameras and earpiece</string>
+    <string name="part_top_unit">Top unit</string>
+    <string name="likelihood_unlikely">Unlikely</string>
+    <string name="likelihood_possible">Possible</string>
+    <string name="likelihood_likely">Likely</string>
+    <string name="likelihood_needs_more_data">Needs more data</string>
+    <string name="likelihood_bar_description">Chance of a fault: %1$s, %2$s</string>
+    <string name="on_this_phone">On this phone</string>
+    <string name="sample_data_notice">Sample data</string>
+</resources>

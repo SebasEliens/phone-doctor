@@ -7,5 +7,4 @@ android {
 }
 
 dependencies {
-    implementation(libs.vico.compose.m3)
 }
