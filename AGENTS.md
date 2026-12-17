@@ -18,16 +18,18 @@ carries an uncertainty and the signals that drove it. Everything runs on-device;
 | `core/model/` | Kotlin/JVM | Pure data types: units (value classes), parts, samples, findings |
 | `core/data/` | Android lib | Room 3 (`androidx.room3`) time series, DataStore settings, repositories, CSV/JSON export |
 | `core/sensing/` | Android lib | Signal collectors (BatteryManager, PowerManager thermal, SensorManager, radio RSSI), WorkManager |
+| `core/ui/` | Android lib | Shared Compose widgets every feature uses: likelihood bar and chip, part names, privacy chip |
 | `core/estimation/` | Kotlin/JVM | Estimators with uncertainty: capacity, internal resistance, change points, anomalies. **No Android deps.** |
-| `feature/dashboard/` | Android lib | Per-part health overview |
+| `feature/dashboard/` | Android lib | Health tab: per-part health overview and part details |
 | `feature/battery/` | Android lib | Charge curves, capacity trend (Vico charts) |
-| `feature/probes/` | Android lib | Guided tests: audio loop, touch grid, display colours, camera dark/flat frame, flash |
-| `feature/report/` | Android lib | Ranked part verdicts, export |
+| `feature/probes/` | Android lib | Check-ups tab: touch check-up, camera check-up, repair check |
+| `feature/report/` | Android lib | Parts report (opened from Health, not a tab): ranked verdicts, links, export |
 | `analysis/` | Python (uv) | Notebooks, estimator prototypes, synthetic data, LiteRT model training |
 | `docs/` | Markdown | Design notes, `signals.md`, ADRs in `docs/adr/` |
 | `build-logic/` | Gradle | Convention plugins (`phonedoctor.*`); module build files stay a few lines |
 
-Dependency direction: `app → feature/* → core/*`; features never depend on each other; `core/estimation` and
+Dependency direction: `app → feature/* → core/*`; until the collectors exist, `core/data` binds
+`PhoneHealthRepository` to sample data (ADR 0003); features never depend on each other; `core/estimation` and
 `core/model` depend on nothing Android.
 
 ## Commands

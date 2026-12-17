@@ -1,5 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="battery_title">Battery</string>
-    <string name="battery_placeholder">Charge curves and the capacity trend arrive in milestone 1 (battery logger).</string>
+    <plurals name="battery_charges_logged">
+        <item quantity="one">%d charge logged</item>
+        <item quantity="other">%d charges logged</item>
+    </plurals>
+    <plurals name="battery_in_days">
+        <item quantity="one">in %d day</item>
+        <item quantity="other">in %d days</item>
+    </plurals>
+    <string name="battery_subtitle">%1$s %2$s</string>
+    <string name="battery_logging_since_today">Logging since today</string>
+    <string name="battery_privacy">Everything Phone Doctor logs stays on this phone. The app has no internet access, and data leaves the phone only when you export it.</string>
+
+    <!-- Capacity -->
+    <string name="battery_capacity_title">Capacity</string>
+    <string name="battery_capacity_range">%1$s to %2$s mAh</string>
+    <string name="battery_capacity_design">New, it holds %1$s mAh.</string>
+    <string name="battery_capacity_design_label">new: %1$s</string>
+    <string name="battery_capacity_width_needs_more">%1$s mAh wide; useful once under %2$s</string>
+    <string name="battery_capacity_width_useful">%1$s mAh wide; narrow enough to use</string>
+    <string name="battery_capacity_progress">Charges toward a useful estimate: %1$d of %2$d</string>
+    <string name="battery_capacity_nothing_to_do">The range narrows as you charge. Nothing to do but charge as usual.</string>
+    <string name="battery_capacity_axis_description">Capacity between %1$s and %2$s mAh; a new battery holds %3$s mAh</string>
+    <string name="battery_capacity_pending">The first capacity estimate appears after a few more charges.</string>
+
+    <!-- Charge limit (FC-001) -->
+    <string name="battery_limit_title">Your charges stop at %1$d%%</string>
+    <plurals name="battery_limit_body">
+        <item quantity="one">%1$d of %2$d stopped at exactly %3$d%%. That looks like a charge limit in Settings, not a port fault, so they do not count against the USB-C port.</item>
+        <item quantity="other">%1$d of %2$d stopped at exactly %3$d%%. That looks like a charge limit in Settings, not a port fault, so they do not count against the USB-C port.</item>
+    </plurals>
+    <string name="battery_limit_yes">Yes, I set a limit</string>
+    <string name="battery_limit_no">No</string>
+    <string name="battery_limit_answered_yes">Thanks. Phone Doctor treats stops at %1$d%% as your charge limit, so they do not count against the USB-C port.</string>
+    <string name="battery_limit_answered_no">Noted. Stops at %1$d%% may point at the USB-C port or the cable, so Phone Doctor keeps watching them.</string>
+
+    <!-- Sessions -->
+    <string name="battery_sessions_title">Charge sessions</string>
+    <string name="battery_session_range">%1$d%% → %2$d%%</string>
+    <string name="battery_session_summary">%1$s · %2$s</string>
+    <string name="battery_duration_minutes">%1$d min</string>
+    <string name="battery_duration_hours">%1$d h %2$d min</string>
+    <string name="battery_end_capped">Capped by a charge limit</string>
+    <string name="battery_end_unplugged">You unplugged</string>
+    <string name="battery_end_full">Full</string>
+    <string name="battery_end_interrupted">Interrupted</string>
+    <string name="battery_end_capped_detail">Charging stopped at the same level as your other capped charges. That is how a charge limit behaves.</string>
+    <string name="battery_end_unplugged_detail">Charging ran steadily until the cable came out. That looks like you unplugging, not a loose port.</string>
+    <string name="battery_end_full_detail">The battery charged to full and charging stopped on its own.</string>
+    <string name="battery_end_interrupted_detail">Charging broke off for no reason the app could see. Stops like this may point at the USB-C port or the cable.</string>
+    <string name="battery_session_charged">Charged</string>
+    <string name="battery_session_took">Took</string>
+    <string name="battery_session_counts_against_port">Counts against the port</string>
+    <string name="battery_yes">yes</string>
+    <string name="battery_no">no</string>
+    <string name="battery_session_close">Close</string>
+    <string name="battery_curve_description">Charge curve from %1$d%% to %2$d%% over %3$s</string>
+    <string name="battery_curve_percent_axis">%1$d%%</string>
+
+    <!-- First launch -->
+    <string name="battery_empty_title">No charges logged yet</string>
+    <string name="battery_empty_body">Phone Doctor learns from your charges and needs a few weeks of them. Charge as you always do; partial charges count too. There is nothing else to do.</string>
+    <string name="battery_empty_progress_label">Charges logged</string>
+    <string name="battery_empty_progress">%1$d of %2$d</string>
+    <plurals name="battery_empty_first_estimate">
+        <item quantity="one">A first rough estimate appears after about %d charge, a useful one after a few weeks.</item>
+        <item quantity="other">A first rough estimate appears after about %d charges, a useful one after a few weeks.</item>
+    </plurals>
 </resources>

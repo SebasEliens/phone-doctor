@@ -1,5 +1,86 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="dashboard_title">Health overview</string>
-    <string name="dashboard_placeholder">Per-part health appears here once enough data has been logged.</string>
+    <!-- Health tab -->
+    <string name="health_title">Health</string>
+    <string name="health_subtitle">%1$s · %2$s</string>
+    <string name="health_more">More options</string>
+    <string name="health_menu_sample_header">Sample data</string>
+    <string name="health_menu_first_launch">First launch</string>
+    <string name="health_menu_after_three_weeks">After 3 weeks</string>
+    <string name="health_lead_label">Most likely cause</string>
+    <string name="health_lead_evidence">See the evidence</string>
+    <string name="health_lead_how_sure">How sure?</string>
+    <string name="health_no_lead_title">Nothing points to a faulty part</string>
+    <string name="health_no_lead_body">Every part that has been checked looks fine. Parts that were never checked stay unranked.</string>
+    <string name="health_all_parts">All parts</string>
+    <string name="health_not_checked_with">Not checked · %1$s</string>
+    <string name="health_learns_from_charging">Logging · learns from each charge</string>
+    <string name="health_no_test">No test for this part yet</string>
+    <string name="health_check">Check</string>
+    <string name="health_repair_title">Planning a repair?</string>
+    <string name="health_repair_body">Run a repair check before and after. It compares the new part with today\'s baseline.</string>
+    <string name="health_repair_button">Repair check</string>
+    <string name="health_report_button">Parts report and export</string>
+    <string name="health_footer">Analysed on this phone. No internet access.</string>
+    <string name="health_empty_title">No verdicts yet</string>
+    <string name="health_empty_lead">Something wrong right now? Start with a check-up.</string>
+    <string name="health_empty_body">Check-ups answer in minutes. Battery health builds up on its own over a few weeks of normal charging.</string>
+    <string name="health_empty_known">What Phone Doctor knows so far</string>
+    <string name="health_tip_title">Tip: record a baseline while things work</string>
+    <string name="health_tip_body">A check-up on a healthy phone gives later results something to compare with, for example after a fall or a repair.</string>
+
+    <!-- Check-up names -->
+    <string name="checkup_touch_screen">touch check-up, 4 min</string>
+    <string name="checkup_cameras">camera check-up, 4 min</string>
+    <string name="checkup_repair">repair check</string>
+
+    <!-- How sure sheet -->
+    <string name="certainty_title">How sure is Phone Doctor?</string>
+    <string name="certainty_intro">Every verdict is a range, not a yes or no. The bar runs from 0% on the left to 100% on the right, and the coloured band is where the chance of a fault lies.</string>
+    <string name="certainty_likely">A narrow band far to the right: the evidence points at this part. 65–90% means that of 10 phones with this evidence, somewhere between 6 or 7 and 9 would have this fault.</string>
+    <string name="certainty_needs_more_data">A wide, striped band: not enough evidence yet. It narrows by itself as the phone is used, or after a check-up.</string>
+    <string name="certainty_unlikely">A narrow band far to the left: the evidence points away from this part. It can still fail later.</string>
+    <string name="certainty_words">Unlikely: the whole range is below 20%. Likely: the whole range is 50% or more. Possible: in between. A range wider than 50 points is \"Needs more data\".</string>
+    <string name="certainty_on_this_phone">Ranges come from this phone\'s own data, worked out on this phone only.</string>
+    <string name="certainty_done">Got it</string>
+
+    <!-- Privacy sheet -->
+    <string name="privacy_title">On this phone only</string>
+    <string name="privacy_internet">Internet permission: none</string>
+    <string name="privacy_backup">Cloud backup: off</string>
+    <string name="privacy_export">Leaves the phone only when you export</string>
+    <string name="privacy_touch">Touch positions are never exported, because they can show what you typed.</string>
+    <string name="privacy_close">Close</string>
+
+    <!-- Part detail -->
+    <string name="detail_back">Back</string>
+    <string name="detail_scale_start">0%</string>
+    <string name="detail_scale_end">100%</string>
+    <string name="detail_why">Why Phone Doctor thinks so</string>
+    <string name="detail_evidence_source">%1$s · %2$s</string>
+    <string name="detail_source_passive">logged in the background</string>
+    <string name="detail_source_check_up">check-up</string>
+    <string name="detail_source_user">your answer</string>
+    <string name="detail_map_title">Where the ghost touches land</string>
+    <plurals name="detail_map_caption">
+        <item quantity="one">%1$d ghost touch. %2$d%% lie on the marked sensor row or column, which fits one damaged row and one damaged column.</item>
+        <item quantity="other">%1$d ghost touches. %2$d%% lie on the marked sensor row or column, which fits one damaged row and one damaged column.</item>
+    </plurals>
+    <string name="detail_map_sample">Positions are invented for the sample. Real touch positions never leave the phone.</string>
+    <plurals name="detail_map_description">
+        <item quantity="one">Map of the touch panel with %1$d ghost touch</item>
+        <item quantity="other">Map of the touch panel with %1$d ghost touches, most on one sensor row and one column</item>
+    </plurals>
+    <string name="detail_cannot_tell">What this cannot tell</string>
+    <string name="detail_next_steps">What to do</string>
+    <string name="detail_repair_check">Repair check</string>
+    <string name="detail_spare_part">Spare part at Fairphone</string>
+    <string name="detail_repair_guide">Repair guide</string>
+    <string name="detail_report">Parts report</string>
+    <string name="detail_links_note">Links open in your browser. Phone Doctor itself has no internet access.</string>
+    <string name="detail_not_checked_title">Not checked yet</string>
+    <string name="detail_not_checked_check_up">No check-up has covered this part yet, so Phone Doctor will not guess. The %1$s gives a first verdict.</string>
+    <string name="detail_not_checked_charging">Phone Doctor learns about this part from normal charging. A first estimate comes after a few charges.</string>
+    <string name="detail_not_checked_no_test">Phone Doctor has no test for this part yet. It will not guess.</string>
+    <string name="detail_start_check_up">Start the check-up</string>
 </resources>

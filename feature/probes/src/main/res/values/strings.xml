@@ -1,5 +1,143 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="probes_title">Probes</string>
-    <string name="probes_placeholder">Guided tests (audio loop, touch grid, display colours, camera, flash) arrive in milestone 3.</string>
+    <!-- Shared -->
+    <string name="checkup_close">Close</string>
+    <string name="checkup_back">Back</string>
+    <string name="checkup_start">Start</string>
+    <string name="checkup_step_of">Step %1$d of %2$d</string>
+    <string name="checkup_quit_title">Stop this check-up?</string>
+    <string name="checkup_quit_text">What it has measured so far is discarded.</string>
+    <string name="checkup_quit_confirm">Stop</string>
+    <string name="checkup_quit_dismiss">Keep going</string>
+    <string name="checkup_next">Next</string>
+    <string name="checkup_verdict">%1$s: %2$s</string>
+
+    <!-- Check-ups list -->
+    <string name="checkups_title">Check-ups</string>
+    <string name="checkups_subtitle">Short guided tests. You stay with the phone.</string>
+    <string name="checkups_section_repairs">Repairs</string>
+    <string name="checkup_touch_name">Touch screen</string>
+    <string name="checkup_touch_summary">Ghost touches and dead spots · about 4 min · needs a charger</string>
+    <string name="checkup_camera_name">Cameras</string>
+    <string name="checkup_camera_summary">Focus and hot pixels · about 4 min · needs a second screen or a printout</string>
+    <string name="checkup_repair_name">Repair check after a swap</string>
+    <string name="checkup_repair_summary">Checks the new part and its neighbours · about 10 min</string>
+
+    <!-- Touch check-up -->
+    <string name="touch_title">Touch check-up</string>
+    <string name="touch_intro_headline">Does the screen touch itself?</string>
+    <string name="touch_intro_body">You will move the phone in five ways. Phone Doctor counts touches that you did not make, and where they land.</string>
+    <string name="touch_intro_privacy">Touch positions stay on this phone and are never exported, because they can show what you typed.</string>
+    <string name="touch_step_flat">Lay the phone flat and let go</string>
+    <string name="touch_step_held">Hold it by the edges</string>
+    <string name="touch_step_flexed">Gently flex and twist it</string>
+    <string name="touch_step_plugged_in">Plug in a charger, then lay it flat</string>
+    <string name="touch_step_finger_drag">Drag one finger over the whole screen</string>
+    <string name="touch_step_flat_hint">Do not touch it. A healthy screen stays silent.</string>
+    <string name="touch_step_held_hint">Keep your fingers off the glass.</string>
+    <string name="touch_step_flexed_hint">As if wringing a towel, very lightly.</string>
+    <string name="touch_step_plugged_in_hint">Use your usual wall charger.</string>
+    <string name="touch_step_held_live">Ghosts appear when you hold it.</string>
+    <string name="touch_step_flexed_live">Still landing on the same row.</string>
+    <string name="touch_step_plugged_in_live">Most ghosts come right after plugging in.</string>
+    <string name="touch_rate_flat">Flat</string>
+    <string name="touch_rate_held">Held</string>
+    <string name="touch_rate_flexed">Flexed</string>
+    <string name="touch_rate_plugged_in">Plugged in</string>
+    <string name="touch_rate_finger_drag">Finger drag</string>
+    <string name="touch_step_seconds">%1$d s</string>
+    <string name="touch_getting_ready">Getting ready</string>
+    <string name="touch_calibrate_instruction">Tap the dot three times</string>
+    <string name="touch_calibrate_body">This teaches Phone Doctor what your own taps look like, so it can tell them apart from ghosts.</string>
+    <string name="touch_calibrate_count">%1$d / %2$d</string>
+    <string name="touch_ghosts_this_step">Ghost touches this step</string>
+    <string name="touch_ghosts_total">Whole check-up</string>
+    <string name="touch_next_step">Next step</string>
+    <string name="touch_drag_coverage">Keep it on the glass. Covered: %1$d%% · %2$d s left</string>
+    <string name="touch_drag_done">Done</string>
+    <string name="touch_result_title">Touch result</string>
+    <plurals name="touch_result_found">
+        <item quantity="one">%d ghost touch found</item>
+        <item quantity="other">%d ghost touches found</item>
+    </plurals>
+    <string name="touch_result_explanation">Ghost touches lie on sensor lines and rise when the phone is handled, which points to the display module or its connector.</string>
+    <string name="touch_result_where">Where they landed</string>
+    <string name="touch_result_bands">%1$d%% lie on one sensor row and one sensor column (highlighted).</string>
+    <string name="touch_result_no_bands">They do not line up on one row or column.</string>
+    <string name="touch_result_map_description">Map of the screen with %1$d ghost touches</string>
+    <string name="touch_result_when">When they happened</string>
+    <string name="touch_result_rate">%1$d/min</string>
+    <string name="touch_result_drag_note">Finger drag: no dead spots, no jumps.</string>
+    <string name="touch_result_next">Next</string>
+    <string name="touch_result_next_body">Replace the display module. Check the battery for swelling while the phone is open. If ghosts remain after the swap, this reading is wrong, and the repair check will tell you.</string>
+    <string name="touch_result_open_report">Open parts report</string>
+    <string name="touch_result_save_baseline">Save as baseline</string>
+    <string name="touch_result_baseline_saved">Saved as the baseline for the display module</string>
+
+    <!-- Camera check-up -->
+    <string name="camera_title">Camera check-up</string>
+    <string name="camera_intro_headline">Are the cameras sharp and clean?</string>
+    <string name="camera_intro_body">Point each camera at a target from two distances, then cover them for a dark photo. Phone Doctor scores focus and looks for hot pixels.</string>
+    <string name="camera_intro_target_title">You need a target</string>
+    <string name="camera_intro_target_body">Show the target on a laptop or tablet, or print it. Good light, no glare.</string>
+    <string name="camera_step_front_near">Front camera, 15 cm away</string>
+    <string name="camera_step_front_far">Front camera, 40 cm away</string>
+    <string name="camera_step_rear_far">Rear camera, 40 cm away</string>
+    <string name="camera_step_dark">Cover both cameras</string>
+    <string name="camera_step_front_near_instruction">Front camera. Hold the target 15 cm away.</string>
+    <string name="camera_step_front_far_instruction">Front camera. Now 40 cm away.</string>
+    <string name="camera_step_rear_far_instruction">Rear camera, 40 cm away.</string>
+    <string name="camera_step_dark_instruction">Cover both cameras with a finger.</string>
+    <string name="camera_capture_hint">Hold steady. It captures when the target fills the frame.</string>
+    <string name="camera_dark_hint">Covered. Looking for bright dots in the dark.</string>
+    <string name="camera_focus">Focus</string>
+    <string name="camera_hot_pixels">Hot pixels</string>
+    <string name="camera_score">%1$d / 100</string>
+    <string name="camera_score_pending">–</string>
+    <string name="camera_hot_pixels_found">%1$d found</string>
+    <string name="camera_capture">Capture</string>
+    <string name="camera_preview_description">Camera preview of the target</string>
+    <string name="camera_result_title">Camera result</string>
+    <string name="camera_result_eyebrow">Front camera is soft</string>
+    <string name="camera_result_headline">Something may cover the front camera</string>
+    <string name="camera_result_focus_locked">focus locked</string>
+    <string name="camera_result_focus_not_locked">focus does not lock</string>
+    <string name="camera_result_shot">%1$s, %2$d cm</string>
+    <string name="camera_front">Front</string>
+    <string name="camera_rear">Rear</string>
+    <string name="camera_result_score_note">Sharpness: 100 is as sharp as this camera gets.</string>
+    <string name="camera_result_causes">Possible causes, most likely first</string>
+    <string name="camera_cause_film">A film or adhesive over the camera hole, often left after a display swap</string>
+    <string name="camera_cause_seating">The display module seated off-centre</string>
+    <string name="camera_cause_camera">The front camera itself</string>
+    <string name="camera_result_next_body">Look at the camera hole in the display. Peel off any film, then run this check-up again. Do not order a camera yet.</string>
+    <string name="camera_result_run_repair_check">Run a repair check</string>
+    <string name="camera_result_run_again">Run again</string>
+
+    <!-- Repair check -->
+    <string name="repair_title">Repair check</string>
+    <string name="repair_which_part">Which part did you swap?</string>
+    <string name="repair_will_check">Phone Doctor will check</string>
+    <string name="repair_role_swapped">The part you swapped</string>
+    <string name="repair_role_neighbour">Next to it; a swap can disturb it</string>
+    <string name="repair_note">Results are compared with your earlier check-ups. Where there is none, the part is compared with its specification.</string>
+    <plurals name="repair_run">
+        <item quantity="one">Run %d check</item>
+        <item quantity="other">Run %d checks</item>
+    </plurals>
+    <string name="repair_running_title">After the %1$s swap</string>
+    <string name="repair_status_waiting">Waiting</string>
+    <string name="repair_status_running">Running</string>
+    <string name="repair_status_done">Done</string>
+    <string name="repair_result_title">Repair check result</string>
+    <string name="repair_result_eyebrow">%1$s swapped</string>
+    <string name="repair_before_after">%1$s → %2$s</string>
+    <string name="repair_no_baseline">no earlier check-up</string>
+    <string name="repair_outcome_fixed">Fixed</string>
+    <string name="repair_outcome_unchanged">Unchanged</string>
+    <string name="repair_outcome_worse">Worse</string>
+    <string name="repair_outcome_no_baseline_fails">No earlier check-up: does not meet spec</string>
+    <string name="repair_outcome_no_baseline_meets">No earlier check-up: meets spec</string>
+    <string name="repair_check_another">Check another swap</string>
+    <string name="repair_done">Done</string>
 </resources>

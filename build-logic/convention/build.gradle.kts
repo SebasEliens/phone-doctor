@@ -26,6 +26,10 @@ gradlePlugin {
             id = libs.plugins.phonedoctor.android.library.get().pluginId
             implementationClass = "AndroidLibraryConventionPlugin"
         }
+        register("androidComposeLibrary") {
+            id = libs.plugins.phonedoctor.android.compose.library.get().pluginId
+            implementationClass = "AndroidComposeLibraryConventionPlugin"
+        }
         register("androidFeature") {
             id = libs.plugins.phonedoctor.android.feature.get().pluginId
             implementationClass = "AndroidFeatureConventionPlugin"

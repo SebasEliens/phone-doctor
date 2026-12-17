@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Phone Doctor</string>
-    <string name="nav_dashboard">Health</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_check_ups">Check-ups</string>
     <string name="nav_battery">Battery</string>
-    <string name="nav_probes">Probes</string>
-    <string name="nav_report">Report</string>
 </resources>
