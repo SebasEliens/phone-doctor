@@ -39,15 +39,8 @@ export (CSV/JSON) only happens when you ask for it.
 
 ## Status
 
-| Milestone | Scope | Status |
-|---|---|---|
-| M0 | Skeleton: modules, build, DI, navigation, CI, lint, docs | done |
-| M1 | Battery logger: sampling into Room, charge sessions, charge curves, CSV export | next |
-| M2 | Battery health: capacity and internal resistance with uncertainty, time to 80% | |
-| M3 | Guided probes: audio loop, touch grid, display, camera dark frame, flash | |
-| M4 | Baselines and anomalies: thermal/charging baselines, change points, first LiteRT model | |
-| M5 | Parts report: map findings to Fairphone (Gen. 6) parts, rank, link shop + repair guides | |
-| M6 | Optional: on-device LLM explains the report in plain language | |
+M0, the skeleton, is done. M1, the battery logger, is next. The horizon and the milestones that lead to it
+are in [docs/roadmap.md](docs/roadmap.md).
 
 ## Build
 

@@ -24,7 +24,7 @@ Parts: BAT battery · DSP display · USB USB-C port + loudspeaker · CAM cameras
 | Cellular signal strength | `TelephonyManager` / `SignalStrength` | dBm | — | to verify | periodic | (antenna, not modular) | planned |
 | Wi-Fi RSSI | `ConnectivityManager` network callbacks / `WifiInfo` | dBm | — | to verify (may need location) | periodic | (antenna, not modular) | planned |
 
-## Probe signals (M3)
+## Probe signals (M2 touch, M3 camera; the rest after the horizon)
 
 | Probe | API | Permission | Informs | Status |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Parts: BAT battery · DSP display · USB USB-C port + loudspeaker · CAM cameras
 
 | Signal | Why | Possible route |
 |---|---|---|
-| True battery state of health | System API / privileged permission | none; estimate it ourselves (M2) |
+| True battery state of health | System API / privileged permission | none; estimate it ourselves (M4) |
 | logcat, `dumpsys battery` / `batterystats` | `READ_LOGS` / `DUMP` are signature/privileged | optional "power mode": user grants via `adb shell pm grant`; never required |
 
 ## Merged-manifest permissions (M0)

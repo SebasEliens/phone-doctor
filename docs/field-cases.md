@@ -130,7 +130,7 @@ events during real typing and looks for extra touch-downs: very short or light t
 a finger is down. Also: repeat the tests when the random typing happens, and note whether it happens on the charger, off it, or both (charger
 noise is a known cause of phantom touches).
 
-**Why it matters for phone-doctor.** This is the target case for the M3 touch-grid probe. Note that a normal app
+**Why it matters for phone-doctor.** This is the target case for the M2 touch probe. Note that a normal app
 cannot read raw input events; the in-app probe sees touches through the UI toolkit, so it measures what the
 keyboard would see. The probe should report coverage gaps, position jumps and touches that arrive with no
 finger down, each with a location on screen. The 2026-12-03 episode adds a candidate pattern: a burst of touches,

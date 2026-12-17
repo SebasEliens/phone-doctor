@@ -14,4 +14,4 @@ uv add <pkg>                  # add a dependency (updates pyproject.toml and uv.
 - Synthetic generators take an explicit `numpy.random.Generator` (fixed seed) and return the ground truth with the data.
 - Estimator prototypes here are the reference for the Kotlin ports in `core/estimation`; share fixtures and expected values.
 - Never commit real device logs (`data/raw/` is gitignored). Clear notebook outputs that contain personal data.
-- TensorFlow/LiteRT dependencies get added when the first model is trained (M4), in their own dependency group.
+- TensorFlow/LiteRT dependencies get added when the first model is trained (after the horizon in `docs/roadmap.md`), in their own dependency group.
